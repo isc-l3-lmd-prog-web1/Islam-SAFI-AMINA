@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0b3d2e;
+    color:white;
+}
+
+nav{
+    background:#1c5c4f;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+}
+
+form{
+    max-width:400px;
+    margin:auto;
+    padding:30px;
+}
+
+input,textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#f4b400;
+    border:none;
+    font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Accueil</a>
+<a href="presentation.html">Présentation</a>
+<a href="horaires.html">Horaires</a>
+<a href="conseils.html">Conseils</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<h2 style="text-align:center;">📩 Contact</h2>
+
+<form onsubmit="envoyer(event)">
+<input type="text" id="nom" placeholder="Votre nom" required>
+
+<input type="email" id="email" placeholder="Votre email" required>
+
+<textarea id="msg" placeholder="Votre message"></textarea>
+
+<button type="submit">Envoyer</button>
+</form>
+
+<p id="result" style="text-align:center;"></p>
+
+<script>
+function envoyer(e){
+    e.preventDefault();
+
+    document.getElementById("result").innerHTML =
+    "Message envoyé avec succès ✔️";
+}
+</script>
+
+</body>
+</html>
